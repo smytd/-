@@ -1,0 +1,3 @@
+"contrast","treated_arrays","vehicle_arrays","arrays_in_contrast","arrays_in_three_arm_fit","treated_GSM","shared_vehicle_GSM","biological_independence","interpretation"
+"FGF15 minus Vehicle",2,2,4,6,"GSM727848 GSM727849","GSM727846 GSM727847","unconfirmed","exploratory array-level comparison"
+"FGF19 minus Vehicle",2,2,4,6,"GSM727850 GSM727851","GSM727846 GSM727847","unconfirmed","exploratory array-level comparison"

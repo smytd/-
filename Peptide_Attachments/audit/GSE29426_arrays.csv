@@ -1,0 +1,7 @@
+"column","GSM","title","platform","arm","arrays_per_arm","individual_mouse_count","pooling","biological_independence"
+1,"GSM727846","WT, Vehicle, 1","GPL8321","Vehicle",2,,"unconfirmed","unconfirmed"
+2,"GSM727847","WT, Vehicle, 2","GPL8321","Vehicle",2,,"unconfirmed","unconfirmed"
+3,"GSM727848","WT, FGF15, 1","GPL8321","FGF15",2,,"unconfirmed","unconfirmed"
+4,"GSM727849","WT, FGF15, 2","GPL8321","FGF15",2,,"unconfirmed","unconfirmed"
+5,"GSM727850","WT, FGF19, 1","GPL8321","FGF19",2,,"unconfirmed","unconfirmed"
+6,"GSM727851","WT, FGF19, 2","GPL8321","FGF19",2,,"unconfirmed","unconfirmed"

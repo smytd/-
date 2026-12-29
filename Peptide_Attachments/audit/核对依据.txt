@@ -1,0 +1,19 @@
+﻿分析单位和方向核对说明
+
+图 1d 的两个轴
+横轴为按样本标签定义的重分析 log2FC 百分位，方向为环肽减载体。纵轴为未翻转的 GEO 原表 log2FC 百分位，方向编码未核实。各自排名，不做符号对齐。source_data/1d_ranks.csv 分别保存 logFC、log2FoldChange、percentile_new、percentile_GEO。图上分格计数只用于显示。
+高脂日粮肝脏中，Cyp7a1 的上述四列依次约为 +0.773、-0.646、98.895、0.327。负相关可能涉及方向编码，但原因未证实。原表仅供核查，没有翻转或并入后续检验。其余各图的环肽效应按标签计算。非诺贝特和激素各以本研究内的载体为参照。
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104914
+
+GSE73298
+GEO 的总体设计写 36 份，逐组 n、样本列表与已下载的矩阵各为 34 份。各列与 tables/10_PPAR_design.csv 及 19_PPAR_samples.csv 对照，使用实际列数。没有补足缺少的两列，也不推定形成差异的原因。非诺贝特微阵列独立于 GSE104914。按载体、非诺贝特的顺序，LWT 为 4、5，LKO 为 4、5，WT 为 4、4，KO 为 3、5。同一模型中的药效与交互项重复使用样本，不能跨对比加总。
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73298
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4941147/
+
+GSE29426
+GSM727846 等 6 个阵列与本地矩阵、tables/05_microarray.csv、source_data/4de_hormone.csv 的列名一致。FGF15 与 FGF19 的比较分别使用两个给药阵列和同两个载体阵列。三组模型共 6 个阵列。5、6 号阵列对应 FGF19，图 3b 的 FGF19 列则来自另一项研究 GSE158359。
+原论文图 1A 的每组 4 只为定量 PCR，图 1B 的合样为蛋白印迹。两者都不足以推断阵列的独立小鼠数。核对了可访问的论文正文、样本记录和输入矩阵，未取得能说明阵列合样情况的补充材料。生物学独立性未确认。空白动物数表示未知。表 14_reference_checks.csv 的 n 是基因数。
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29426
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM727846
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3131185/
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158359

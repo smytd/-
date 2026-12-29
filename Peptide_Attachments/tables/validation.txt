@@ -1,0 +1,4 @@
+PASS: source identifiers, group counts, gene coverage, main contrast and direction audit.
+PASS: within-contrast BH, nutrition contrast identities, scores and signature counts.
+PASS: Reactome proteins, pathway multiplicity and direction counts.
+PASS: six PNG outputs.

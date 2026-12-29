@@ -1,0 +1,19 @@
+# Only the leading platform annotation is needed from this large public SOFT file.
+if(!file.exists("platform.gz"))download.file("https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL10nnn/GPL10787/soft/GPL10787_family.soft.gz","platform.gz",mode="wb")
+prepGPL=function(){
+ con=gzfile("platform.gz","rt");on.exit(close(con))
+ block=character()
+ repeat{
+  x=readLines(con,n=20000,warn=FALSE)
+  stopifnot(length(x)>0)
+  block=c(block,x)
+  if(any(x=="!platform_table_end"))break
+ }
+ x=block[(which(block=="!platform_table_begin")+1):(which(block=="!platform_table_end")-1)]
+ header=strsplit(x[1],"\t")[[1]]
+ tab=read.delim(text=x,quote="",comment.char="",colClasses=ifelse(header%in%c("ID","GENE_SYMBOL"),"character","NULL"))
+ stopifnot(!anyDuplicated(tab$ID))
+ out=gzfile("data/GPL10787_map.tsv.gz","wt");on.exit(close(out),add=TRUE)
+ write.table(tab,out,quote=FALSE,row.names=FALSE,sep="\t")
+}
+prepGPL()
